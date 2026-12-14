@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成熟的自由管_自由管品牌官网_自由管生活美学家</title>
+<meta name="description" content="成熟的自由管品牌官网，专注自由管原创设计与手作工艺。了解自由管材质解析、使用指南、系列产品与品牌故事，感受自由管带来的松弛生活美学。">
+<meta name="keywords" content="成熟的自由管,自由管品牌,自由管官网,自由管设计,自由管生活美学">
+<meta property="og:title" content="成熟的自由管_自由管品牌官网_自由管生活美学家">
+<meta property="og:description" content="成熟的自由管品牌官网，专注自由管原创设计与手作工艺，探索松弛生活美学。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-deep:#1f4e4a;
+  --brand-soft:#7fb5ae;
+  --accent:#e0a26a;
+  --ink:#1c2b2a;
+  --ink-2:#41524f;
+  --muted:#6b7c78;
+  --line:#dbe6e3;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,78,74,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+section{padding:72px 0;scroll-margin-top:76px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);position:relative;padding-left:16px}
+h2::before{content:"";position:absolute;left:0;top:.15em;bottom:.15em;width:5px;border-radius:4px;background:linear-gradient(180deg,var(--brand),var(--accent))}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--brand-deep)}
+p{margin:0 0 1em}
+.lead{font-size:1.06rem;color:var(--ink-2)}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--brand);text-transform:uppercase;margin-bottom:.5em}
+.center{text-align:center}
+.center h2{padding-left:0}
+.center h2::before{left:50%;transform:translateX(-50%);top:auto;bottom:-14px;height:4px;width:56px}
+.center .eyebrow{margin-top:.9em}
+
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(244,249,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font-size:1.25rem;font-weight:800;color:var(--brand-deep);letter-spacing:1px;display:flex;align-items:center;gap:8px}
+.logo .dot{width:11px;height:11px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{color:var(--ink-2);font-size:.94rem;font-weight:500;position:relative;padding:6px 0}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--brand);transition:width .28s}
+.nav ul a:hover::after,.nav ul a:focus-visible::after{width:100%}
+.nav ul a:hover{text-decoration:none;color:var(--brand-deep)}
+.burger{display:none;background:none;border:1.5px solid var(--line);border-radius:10px;width:44px;height:40px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 420px at 88% -10%,rgba(127,181,174,.42),transparent 60%),
+  radial-gradient(700px 380px at 4% 110%,rgba(224,162,106,.28),transparent 62%),
+  linear-gradient(160deg,#eef7f5,#f7fbfa 60%,#f0f7f5);
+  padding:84px 0 70px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero .kicker{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--brand-deep);font-size:.82rem;padding:6px 14px;border-radius:999px;box-shadow:var(--shadow);margin-bottom:18px}
+.hero .kicker i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero p{color:var(--ink-2);font-size:1.05rem;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 28px;font-weight:600;font-size:.96rem;cursor:pointer;border:1.5px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,107,.28)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--brand-soft)}
+.btn-ghost:hover{background:var(--brand);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 26px 60px rgba(31,78,74,.22)}
+.hero-figure img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.hero-badge{position:absolute;left:18px;bottom:18px;background:rgba(255,255,255,.94);border-radius:14px;padding:12px 16px;font-size:.84rem;color:var(--brand-deep);box-shadow:var(--shadow);line-height:1.5}
+.hero-badge b{display:block;font-size:1.35rem;color:var(--brand)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:52px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center;transition:transform .25s,box-shadow .25s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* generic card grids */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .28s,box-shadow .28s,border-color .28s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card .body{padding:22px 22px 24px;flex:1;display:flex;flex-direction:column}
+.card .body p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.tag{display:inline-block;font-size:.74rem;letter-spacing:.12em;color:var(--brand);background:#e7f2f0;border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.card h3{margin-bottom:.5em}
+
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.split figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.split .txt p{color:var(--ink-2)}
+.points{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px}
+.points li{display:flex;gap:12px;align-items:flex-start;font-size:.96rem;color:var(--ink-2)}
+.points li i{flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand);color:#fff;font-style:normal;font-size:.75rem;display:flex;align-items:center;justify-content:center;margin-top:4px}
+
+/* filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:34px 0 30px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1.5px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:8px 20px;font-size:.9rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-soft);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchbox{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:8px 8px 8px 18px;min-width:260px;transition:border-color .2s,box-shadow .2s}
+.searchbox:focus-within{border-color:var(--brand-soft);box-shadow:0 0 0 4px rgba(127,181,174,.22)}
+.searchbox input{border:none;outline:none;font:inherit;font-size:.92rem;background:transparent;flex:1;color:var(--ink);min-width:80px}
+.searchbox button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:8px 18px;font:inherit;font-size:.86rem;cursor:pointer;transition:background .2s}
+.searchbox button:hover{background:var(--brand-deep)}
+.empty-note{grid-column:1/-1;text-align:center;padding:48px 20px;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.95rem}
+
+/* article / news list */
+.post{display:grid;grid-template-columns:104px 1fr auto;gap:22px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:transform .25s,box-shadow .25s}
+.post:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.post .date{text-align:center;border-right:1px solid var(--line);padding-right:16px}
+.post .date b{display:block;font-size:1.6rem;color:var(--brand);line-height:1.1}
+.post .date span{font-size:.78rem;color:var(--muted);letter-spacing:.06em}
+.post h3{font-size:1.06rem;margin-bottom:.35em}
+.post p{font-size:.92rem;color:var(--ink-2);margin:0}
+.post .more{white-space:nowrap;font-size:.86rem;color:var(--brand);align-self:center}
+.posts{display:grid;gap:18px}
+
+/* guide / faq */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item.open{border-color:var(--brand-soft);box-shadow:var(--shadow)}
+.faq-q{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;border:none;background:none;font:inherit;font-weight:600;color:var(--brand-deep);text-align:left;padding:20px 22px;cursor:pointer;font-size:1rem}
+.faq-q .ico{flex:0 0 26px;height:26px;border-radius:50%;background:#e7f2f0;color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:1rem;transition:transform .25s,background .25s,color .25s}
+.faq-item.open .ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 22px 20px;margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* quote */
+.quote-band{background:linear-gradient(135deg,var(--brand-deep),#2a615d);color:#eaf4f2;border-radius:24px;padding:clamp(32px,5vw,58px);position:relative;overflow:hidden}
+.quote-band::after{content:"”";position:absolute;right:28px;top:-18px;font-size:12rem;color:rgba(255,255,255,.09);font-family:Georgia,serif;line-height:1}
+.quote-band blockquote{margin:0 0 18px;font-size:clamp(1.1rem,2.2vw,1.5rem);line-height:1.7;font-weight:500}
+.quote-band cite{font-style:normal;font-size:.92rem;color:#b9d8d4}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery a{display:block;border-radius:14px;overflow:hidden;position:relative}
+.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .5s}
+.gallery a:hover img{transform:scale(1.06)}
+.gallery a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* cta */
+.cta{background:linear-gradient(140deg,#f0f8f6,#e9f3f1);border:1px solid var(--line);border-radius:24px;padding:clamp(34px,5vw,60px);text-align:center}
+.cta h2{display:inline-block}
+.cta p{max-width:600px;margin:0 auto 8px;color:var(--ink-2)}
+.cta .btns{justify-content:center}
+
+/* footer */
+footer.site{background:#17302d;color:#c7dbd7;padding:56px 0 30px;margin-top:20px}
+footer.site a{color:#a9ccc6}
+footer.site a:hover{color:#fff}
+.f-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:36px}
+.f-grid h4{color:#fff;font-size:.98rem;margin:0 0 16px;letter-spacing:.06em}
+.f-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:.9rem}
+.f-brand .logo{color:#fff;margin-bottom:12px}
+.f-brand p{font-size:.9rem;color:#9fc0bb;max-width:26em}
+.f-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:40px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.82rem;color:#8fb0ac}
+.copy-link{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#dff0ed;border-radius:999px;padding:8px 20px;font:inherit;font-size:.84rem;cursor:pointer;transition:background .2s}
+.copy-link:hover{background:rgba(255,255,255,.2)}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);background:#17302d;color:#eaf4f2;padding:12px 26px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.35s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.totop{position:fixed;right:20px;bottom:22px;width:48px;height:48px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;box-shadow:0 10px 24px rgba(47,111,107,.4);z-index:110}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-deep)}
+
+/* like / collect */
+.engage{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.engage button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 20px;font:inherit;font-size:.88rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:.2s}
+.engage button:hover{border-color:var(--brand-soft);color:var(--brand-deep)}
+.engage button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.engage button.on.collect{background:var(--accent);border-color:var(--accent)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .split{grid-template-columns:1fr;gap:30px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  section{padding:52px 0}
+  .burger{display:flex}
+  .nav ul{position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 20px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(31,78,74,.12);display:none}
+  .nav ul.open{display:flex}
+  .nav ul li{border-bottom:1px dashed var(--line)}
+  .nav ul li:last-child{border-bottom:none}
+  .nav ul a{display:block;padding:14px 0;font-size:.98rem}
+  .hero{padding:56px 0 46px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .post{grid-template-columns:1fr;gap:14px}
+  .post .date{display:flex;gap:8px;align-items:baseline;border-right:none;border-bottom:1px solid var(--line);padding:0 0 12px;text-align:left}
+  .post .date b{font-size:1.15rem}
+  .post .more{justify-self:start}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .searchbox{min-width:0}
+  .gallery{grid-template-columns:repeat(2,1fr);gap:12px}
+  .f-grid{grid-template-columns:1fr;gap:26px}
+  .quote-band::after{font-size:7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="成熟的自由管首页"><span class="dot"></span>成熟的自由管</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul id="mainnav">
+        <li><a href="#origin">品牌起源</a></li>
+        <li><a href="#craft">工艺解析</a></li>
+        <li><a href="#series">系列产品</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#journal">自由管志</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker"><i></i>成熟的自由管 · 2026 秋冬新章</span>
+        <h1 id="hero-title">成熟的自由管，让生活回到松弛而笃定的节奏</h1>
+        <p class="lead">成熟的自由管不是一件随手可得的器物，而是一种被时间驯服过的生活姿态。我们以天然材质、克制结构与手工打磨，做一支能陪你走过四季的自由管，让每一次拿起都是一次深呼吸。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#series">浏览自由管系列</a>
+          <a class="btn btn-ghost" href="#origin">读懂品牌故事</a>
+        </div>
+        <div class="engage" aria-label="互动区">
+          <button type="button" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♡</span> 喜欢 <b id="likeCount">1,286</b></button>
+          <button type="button" id="collectBtn" class="collect" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+          <button type="button" id="shareBtn"><span aria-hidden="true">↗</span> 分享</button>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80" alt="成熟的自由管在暖光桌面上静置的特写" loading="eager" width="1000" height="850">
+        <figcaption class="hero-badge"><b>12 年</b>专注自由管手作与材质研究</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>12 年</b><span>自由管研发沉淀</span></div>
+        <div class="stat"><b>38 道</b><span>手工打磨工序</span></div>
+        <div class="stat"><b>9 大</b><span>自由管产品系列</span></div>
+        <div class="stat"><b>4.9 / 5</b><span>用户长期体验评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORIGIN -->
+  <section id="origin" aria-labelledby="origin-title">
+    <div class="wrap split">
+      <div class="txt">
+        <span class="eyebrow">Brand Origin · 品牌起源</span>
+        <h2 id="origin-title">一支成熟的自由管，来自一次对慢的执念</h2>
+        <p>2014 年，我们在一间朝南的小工坊里做出第一支自由管。它不追求第一眼的惊艳，而是希望在长年累月的使用里，逐渐贴合掌心的温度与弧度。成熟的自由管，从来不是被设计出来的，而是被使用者「养」出来的。</p>
+        <p>从选材到成型，我们坚持小批量手工推进。木料要在恒湿房静置两百天以上，竹节要经过三轮自然阴干，织物则需经手工水洗定型。每一支成熟的自由管，都记录着材料与匠人之间反复推敲的过程。</p>
+        <ul class="points">
+          <li><i>✓</i><span>材质可追溯：每支自由管均附独立编号与材质档案。</span></li>
+          <li><i>✓</i><span>结构克制：无多余装饰，只保留握持与使用必需的部分。</span></li>
+          <li><i>✓</i><span>长期主义：提供终身保养与修复服务，延长自由管的使用寿命。</span></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=80" alt="匠人在工坊中打磨成熟的自由管的木质部件" loading="lazy" width="900" height="720">
+      </figure>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">Craft Analysis · 工艺解析</span>
+        <h2 id="craft-title">成熟的自由管，藏在三道看不见的工序里</h2>
+        <p class="lead" style="max-width:720px;margin:26px auto 44px">我们拆解一支成熟的自由管，把它还原成材料、结构与手感三个维度，让你真正理解它为何值得被长期使用。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=80" alt="成熟的自由管使用的天然木料纹理细节" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">材质</span>
+            <h3>天然木与竹的呼吸感</h3>
+            <p>成熟的自由管多选用白蜡木、黑胡桃与三年生毛竹。木纤维方向与受力方向保持一致，让长期握持不易变形；表面以植物蜡封护，保留毛孔，越用越温润。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80" alt="成熟的自由管结构比例与手工打磨示意" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">结构</span>
+            <h3>三十八道工序的耐心</h3>
+            <p>从开料、粗磨、细磨到抛光，成熟的自由管要经历三十八道手工工序。每道工序之间留出静置时间，让材料应力自然释放，最终呈现稳定而克制的比例。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=80" alt="成熟的自由管在居家场景中的使用状态" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">手感</span>
+            <h3>贴合掌心的重量分配</h3>
+            <p>成熟的自由管把配重放在靠近手指的位置，让长时间握持也不易疲劳。表面圆角半径经过上百次握测修正，找到既稳定又松弛的手感平衡点。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERIES + FILTER -->
+  <section id="series" aria-labelledby="series-title">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">Product Series · 系列产品</span>
+        <h2 id="series-title">挑选一支与你气质相合的成熟自由管</h2>
+        <p class="lead" style="max-width:720px;margin:26px auto 0">不同材质对应不同的生活场景。你可以按场景筛选，或用关键词快速检索适合你的那一支成熟的自由管。</p>
+      </div>
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按场景筛选自由管系列">
+          <button class="chip active" data-filter="all">全部系列</button>
+          <button class="chip" data-filter="study">书房静读</button>
+          <button class="chip" data-filter="travel">出行随身</button>
+          <button class="chip" data-filter="gift">礼赠收藏</button>
+        </div>
+        <div class="searchbox">
+          <input type="search" id="seriesSearch" placeholder="搜索自由管系列、材质或场景" aria-label="搜索自由管系列">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <div class="grid-3" id="seriesGrid">
+        <article class="card" data-cat="study" data-key="白蜡木 书房 静读 木纹">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="白蜡木系列成熟的自由管在书桌旁静置" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">书房静读</span>
+            <h3>白蜡木 · 静读系列</h3>
+            <p>浅色木纹如晨光，适合长时间阅读与书写。成熟的自由管在此系列中把重量降到最轻，让注意力回到纸页本身。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="study" data-key="黑胡桃 深色 沉稳 书房">
+          <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=800&q=80" alt="黑胡桃木系列成熟的自由管深色沉稳质感" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">书房静读</span>
+            <h3>黑胡桃 · 沉稳系列</h3>
+            <p>深色木纹带有岁月感，油润之后愈发沉稳。成熟的自由管在这一支上更强调配重与握持，适合长时间伏案。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="travel" data-key="毛竹 轻量 随身 出行">
+          <img src="https://images.unsplash.com/photo-1476673160081-cf065607f449?auto=format&fit=crop&w=800&q=80" alt="毛竹系列成熟的自由管轻量便携出行场景" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">出行随身</span>
+            <h3>三年毛竹 · 轻行系列</h3>
+            <p>竹节自然分段，重量轻、强度高。成熟的自由管在此系列中加入便携收纳结构，让旅途中的短暂停顿也有仪式感。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="travel" data-key="棉麻 织物 旅行 柔软">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=80" alt="棉麻织物系列成熟的自由管柔软收纳袋" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">出行随身</span>
+            <h3>棉麻织物 · 旅途系列</h3>
+            <p>手工水洗棉麻包裹，触感柔软。成熟的自由管在这一支上更注重收纳与保护，适合放进随身的包袋里。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="gift" data-key="礼盒 收藏 纪念 编号">
+          <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=800&q=80" alt="编号礼盒版成熟的自由管收藏包装" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">礼赠收藏</span>
+            <h3>编号典藏 · 礼盒系列</h3>
+            <p>每支带独立编号与材质档案，附手写卡片。成熟的自由管在典藏系列中以完整工序呈现，适合作为长期纪念。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="gift" data-key="黄铜 金属 手感 收藏">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80" alt="黄铜配件版成熟的自由管金属质感细节" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">礼赠收藏</span>
+            <h3>黄铜配件 · 岁月系列</h3>
+            <p>黄铜会随使用氧化出独特色泽，与木质形成温润对比。成熟的自由管在这一支上更强调时间留下的痕迹。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE + QUOTE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80" alt="成熟的自由管日常保养与收纳步骤展示" loading="lazy" width="900" height="720">
+        </figure>
+        <div class="txt">
+          <span class="eyebrow">User Guide · 使用指南</span>
+          <h2 id="guide-title">成熟的自由管，需要被温柔以待</h2>
+          <p>好的器物不会因为使用而损耗，反而会因为正确的照料而愈发温润。以下是我们从十二年工坊经验里整理出的保养要点，帮助你的自由管陪你更久。</p>
+          <ul class="points">
+            <li><i>1</i><span>日常擦拭使用干燥软布，避免长时间浸水或暴晒。</span></li>
+            <li><i>2</i><span>每三到六个月以少量植物蜡薄涂一次，静置后擦去多余油脂。</span></li>
+            <li><i>3</i><span>长期不用时放入棉麻收纳袋，置于阴凉通风处保存。</span></li>
+            <li><i>4</i><span>若出现松动或表面划痕，可寄回工坊进行免费检测与修复。</span></li>
+          </ul>
+          <div class="engage">
+            <button type="button" id="likeBtn2" aria-pressed="false"><span aria-hidden="true">♡</span> 指导有用 <b id="guideLike">642</b></button>
+            <button type="button" id="copyBtn"><span aria-hidden="true">⧉</span> 复制本页链接</button>
+          </div>
+        </div>
+      </div>
+      <div class="quote-band" style="margin-top:56px">
+        <blockquote>「成熟的自由管教会我一件事：真正长久的陪伴，往往来自不喧哗的材质与恰到好处的留白。」</blockquote>
+        <cite>—— 品牌主理人 · 林见白</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">Journal · 自由管志</span>
+        <h2 id="journal-title">关于成熟的自由管，我们持续记录</h2>
+        <p class="lead" style="max-width:720px;margin:26px auto 40px">材质笔记、场景观察、用户回访与工坊日志，组成了这份持续更新的自由管志。</p>
+      </div>
+      <div class="posts">
+        <article class="post">
+          <div class="date"><b>12</b><span>2026.03</span></div>
+          <div>
+            <h3>为什么成熟的自由管偏爱白蜡木与黑胡桃</h3>
+            <p>我们从纤维密度、含水率与握持温感三个角度比较了七种常见木料，最终只为成熟的自由管保留两种——它们在长期使用后仍能保持稳定的形变与温润的触感。</p>
+          </div>
+          <a class="more" href="#journal">阅读全文 →</a>
+        </article>
+        <article class="post">
+          <div class="date"><b>08</b><span>2026.05</span></div>
+          <div>
+            <h3>一次徒步回访：把成熟的自由管带进山里</h3>
+            <p>我们邀请六位长期使用者，带着各自的自由管完成一次两天一夜的徒步。回访记录显示，轻量竹制款在户外场景中的握持稳定性，明显优于预期。</p>
+          </div>
+          <a class="more" href="#journal">阅读全文 →</a>
+        </article>
+        <article class="post">
+          <div class="date"><b>21</b><span>2026.09</span></div>
+          <div>
+            <h3>工坊日志：第七代打磨圆角的那点较真</h3>
+            <p>第七代成熟的自由管把圆角半径收紧了 0.4 毫米。看似微小的调整，却让握持时的贴合感有了明显不同——这也是我们反复打样四十余次的原因。</p>
+          </div>
+          <a class="more" href="#journal">阅读全文 →</a>
+        </article>
+        <article class="post">
+          <div class="date"><b>03</b><span>2026.12</span></div>
+          <div>
+            <h3>冬季保养建议：让自由管安稳过冬</h3>
+            <p>室内外温差与干燥空气会影响木质状态。今年冬季，我们建议将自由管存放在湿度 45% 至 60% 的环境里，并适当缩短补蜡周期。</p>
+          </div>
+          <a class="more" href="#journal">阅读全文 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">Impression · 影像</span>
+        <h2 id="gallery-title">成熟的自由管，在日常里静静发光</h2>
+      </div>
+      <div class="gallery" style="margin-top:40px">
+        <a href="#gallery"><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=600&q=80" alt="成熟的自由管与笔记本相伴的书写时刻" loading="lazy" width="600" height="600"></a>
+        <a href="#gallery"><img src="https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=600&q=80" alt="成熟的自由管在窗边自然光下的木纹细节" loading="lazy" width="600" height="600"></a>
+        <a href="#gallery"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=80" alt="成熟的自由管与咖啡杯的晨间生活场景" loading="lazy" width="600" height="600"></a>
+        <a href="#gallery"><img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?auto=format&fit=crop&w=600&q=80" alt="成熟的自由管收纳袋与随身物品平铺展示" loading="lazy" width="600" height="600"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">FAQ · 常见问答</span>
+        <h2 id="faq-title">关于成熟的自由管，你可能想知道</h2>
+      </div>
+      <div class="faq" style="margin-top:38px">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成熟的自由管与其他自由管有什么区别？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>成熟的自由管更强调材料静置时间与手工工序的完整度。我们不追求快速出货，而是让木料与竹材在恒湿环境中充分稳定，再进入打磨环节，因此长期使用后形变更小、触感更温润。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">不同系列的自由管该如何选择？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>如果你常在家阅读或伏案，建议选择白蜡木或黑胡桃系列；经常出行则优先考虑三年毛竹轻行系列；用于礼赠或长期收藏，编号典藏系列会附带完整材质档案与手写卡片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">自由管需要定期保养吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>需要。建议每三到六个月以少量植物蜡薄涂一次，日常以干燥软布擦拭即可。避免长时间浸水、暴晒或放置在过度干燥的暖气旁，能让自由管的状态更稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以寄回工坊维修吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。所有成熟的自由管均享受终身检测与修复服务。若出现松动、开裂或表面划痕，可联系客服寄回工坊，我们会评估后给出修复方案与周期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">礼盒系列是否支持刻字？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。编号典藏系列可提供简短刻字，建议控制在八字以内，以便保留木质本身的纹理美感。刻字需在发货前预留三个工作日。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <span class="eyebrow">Stay in Touch · 保持联系</span>
+        <h2 id="cta-title">与成熟的自由管一起，慢慢生活</h2>
+        <p>留下你的邮箱，我们会不定期寄出自由管志与新品预告。不频繁打扰，只分享值得被记住的细节。</p>
+        <form class="searchbox" style="max-width:440px;margin:26px auto 0" id="subForm">
+          <input type="email" placeholder="请输入你的邮箱地址" aria-label="订阅邮箱" required>
+          <button type="submit">订阅</button>
+        </form>
+        <div class="btns">
+          <a class="btn btn-primary" href="#series">查看全部系列</a>
+          <a class="btn btn-ghost" href="#origin">回到品牌起源</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-brand">
+        <div class="logo"><span class="dot"></span>成熟的自由管</div>
+        <p>以天然材质与手工工序，做一支能长期陪伴你的自由管。我们相信，成熟的自由管来自时间，也回馈时间。</p>
+      </div>
+      <div>
+        <h4>品牌</h4>
+        <ul>
+          <li><a href="#origin">品牌起源</a></li>
+          <li><a href="#craft">工艺解析</a></li>
+          <li><a href="#journal">自由管志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#series">全部系列</a></li>
+          <li><a href="#series">书房静读</a></li>
+          <li><a href="#series">出行随身</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">订阅联系</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 成熟的自由管 · 保留所有权利</span>
+      <button class="copy-link" type="button" id="copyBtn2">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"成熟的自由管",
+  "description":"成熟的自由管品牌官网，专注天然材质自由管的原创设计与手工工艺，提供系列产品、使用指南与保养服务。",
+  "slogan":"让生活回到松弛而笃定的节奏",
+  "foundingDate":"2014",
+  "url":"https://www.example.com",
+  "areaServed":"CN",
+  "knowsAbout":["成熟的自由管","自由管材质","自由管保养","自由管系列"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast helper */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainnav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* like buttons */
+  function bindLike(btnId, countId, base){
+    var btn = document.getElementById(btnId);
+    var count = document.getElementById(countId);
+    if(!btn || !count) return;
+    var liked = false;
+    var num = base;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      num = liked ? base + 1 : base;
+      count.textContent = num;
+      btn.classList.toggle('on', liked);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '感谢你的喜欢，已记下这份心意' : '已取消喜欢');
+    });
+  }
+  bindLike('likeBtn','likeCount',1286);
+  bindLike('likeBtn2','guideLike',642);
+
+  /* collect */
+  var collectBtn = document.getElementById('collectBtn');
+  var collected = false;
+  collectBtn.addEventListener('click', function(){
+    collected = !collected;
+    collectBtn.classList.toggle('on', collected);
+    collectBtn.setAttribute('aria-pressed', collected ? 'true' : 'false');
+    collectBtn.innerHTML = collected
+      ? '<span aria-hidden="true">★</span> 已收藏'
+      : '<span aria-hidden="true">☆</span> 收藏';
+    toast(collected ? '已收藏到你的自由管清单' : '已取消收藏');
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({title:document.title, url:url}).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，去分享给朋友吧'); })
+      .catch(function(){ toast('分享链接：' + url); });
+    } else {
+      toast('分享链接：' + url);
+    }
+  });
+
+  /* copy link */
+  function copyPage(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('本页链接已复制'); })
+      .catch(function(){ toast('复制失败，请手动复制地址栏'); });
+    } else {
+      toast('本页链接：' + url);
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyPage);
+  document.getElementById('copyBtn2').addEventListener('click', copyPage);
+
+  /* series filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#seriesGrid .card'));
+  var searchInput = document.getElementById('seriesSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var grid = document.getElementById('seriesGrid');
+  var currentCat = 'all';
+
+  var emptyNote = document.createElement('div');
+  emptyNote.className = 'empty-note';
+  emptyNote.textContent = '没有找到匹配的自由管系列，换个关键词试试，或查看全部系列。';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var keyOk = !q || (card.dataset.key + ' ' + card.textContent).toLowerCase().indexOf(q) !== -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyNote.parentNode) emptyNote.parentNode.removeChild(emptyNote);
+    if(visible === 0) grid.appendChild(emptyNote);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q) toast('正在筛选与「' + q + '」相关的自由管系列');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ accordion */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* subscribe form */
+  var subForm = document.getElementById('subForm');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var input = subForm.querySelector('input[type="email"]');
+      var val = (input.value || '').trim();
+      if(!val || val.indexOf('@') === -1){
+        toast('请填写有效的邮箱地址');
+        return;
+      }
+      toast('订阅成功，欢迎加入成熟的自由管社群');
+      input.value = '';
+    });
+  }
+
+  /* back to top */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ totop.classList.add('show'); }
+    else { totop.classList.remove('show'); }
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
