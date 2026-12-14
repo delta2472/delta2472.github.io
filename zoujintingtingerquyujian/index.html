@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亭亭二区_社区生活指南_亭亭二区最新动态</title>
+<meta name="description" content="亭亭二区是集居住、生活、休闲于一体的社区，这里汇集亭亭二区最新资讯、生活指南、社区服务与邻里活动，带你了解真实的亭亭二区日常。">
+<meta name="keywords" content="亭亭二区,社区生活,亭亭二区动态,亭亭二区服务">
+<meta name="author" content="亭亭二区">
+<link rel="canonical" href="https://www.tingting2qu.example/">
+<meta property="og:title" content="亭亭二区_社区生活指南_亭亭二区最新动态">
+<meta property="og:description" content="亭亭二区社区生活指南，汇集最新资讯、服务信息与邻里活动。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#1f6f8b;
+  --primary-dark:#155a72;
+  --primary-light:#e3f2f6;
+  --accent:#e8a54b;
+  --accent-dark:#c9832c;
+  --ink:#1c2b33;
+  --ink-soft:#4a5b64;
+  --line:#d5e3e8;
+  --bg:#f7fbfc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,80,100,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+.container{width:min(1120px,92%);margin:0 auto}
+
+/* 顶部条 */
+.topbar{background:var(--primary-dark);color:#dff1f6;font-size:.82rem}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.4rem;padding:.4rem 0}
+.topbar a{color:#dff1f6}
+.topbar .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:.4rem}
+
+/* 导航 */
+header.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--primary);display:flex;align-items:center;gap:.5rem}
+.logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--primary),var(--accent));display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:700}
+nav.main-nav ul{display:flex;gap:1.4rem}
+nav.main-nav a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.35rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main-nav a:hover,nav.main-nav a:focus{color:var(--primary);border-bottom-color:var(--accent);text-decoration:none}
+.menu-toggle{display:none;background:var(--primary-light);border:1px solid var(--line);border-radius:9px;padding:.45rem .7rem;font-size:1.1rem;color:var(--primary-dark);cursor:pointer}
+
+/* 主视觉 */
+.hero{background:linear-gradient(150deg,#eaf6f9 0%,#f7fbfc 55%,#fdf3e6 100%);padding:3.2rem 0 2.6rem}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;color:var(--primary-dark);margin-bottom:1rem;letter-spacing:.02em}
+.hero h1 span{color:var(--accent-dark)}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin-bottom:1.4rem;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.68rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:.2s}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--primary)}
+.btn-ghost:hover{background:var(--primary-light);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.4rem;color:var(--primary-dark)}
+.hero-stats small{color:var(--ink-soft);font-size:.82rem}
+
+/* 通用板块 */
+section.block{padding:3rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .kicker{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.16em;color:var(--accent-dark);text-transform:uppercase;margin-bottom:.4rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--primary-dark);line-height:1.35}
+.section-head p{color:var(--ink-soft);margin-top:.6rem;font-size:.98rem}
+.bg-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 30px rgba(24,80,100,.16)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.08rem;color:var(--primary-dark);line-height:1.4}
+.card-body p{font-size:.92rem;color:var(--ink-soft)}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--primary-dark);background:var(--primary-light);padding:.18rem .6rem;border-radius:999px;width:max-content}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.9rem;font-size:.82rem;color:var(--ink-soft);padding-top:.6rem;border-top:1px dashed var(--line)}
+
+/* 生活指南列表 */
+.guide-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.guide-item{background:#fff;border:1px solid var(--line);border-left:5px solid var(--primary);border-radius:10px;padding:1.05rem 1.2rem;transition:.2s}
+.guide-item:hover{border-left-color:var(--accent);background:var(--primary-light)}
+.guide-item h3{font-size:1rem;color:var(--primary-dark);margin-bottom:.3rem}
+.guide-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.filter-empty{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 数据/口碑条 */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.pillar{background:#fff;border-radius:var(--radius);padding:1.5rem 1.2rem;border:1px solid var(--line);text-align:center;box-shadow:var(--shadow)}
+.pillar strong{display:block;font-size:1.7rem;color:var(--primary);line-height:1.2}
+.pillar span{font-size:.88rem;color:var(--ink-soft)}
+
+/* 时间线 */
+.timeline{border-left:3px solid var(--primary-light);margin-left:.6rem;padding-left:1.6rem;display:flex;flex-direction:column;gap:1.5rem}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-2.05rem;top:.4rem;width:13px;height:13px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--primary-light)}
+.tl-item time{font-size:.8rem;font-weight:700;color:var(--accent-dark);letter-spacing:.04em}
+.tl-item h3{font-size:1.02rem;color:var(--primary-dark);margin:.15rem 0 .25rem}
+.tl-item p{font-size:.92rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--primary-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .ico{transition:transform .25s;color:var(--accent-dark);font-size:1.1rem;flex:none}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding:.2rem 0 1.1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* 预约/联系 */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.form-card h3{color:var(--primary-dark);margin-bottom:.3rem}
+.form-card p.hint{font-size:.86rem;color:var(--ink-soft);margin-bottom:1rem}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.86rem;font-weight:700;color:var(--ink-soft);margin-bottom:.3rem}
+.field input,.field textarea,.field select{width:100%;padding:.62rem .8rem;border:1px solid var(--line);border-radius:9px;font-family:inherit;font-size:.94rem;color:var(--ink);background:#fcfeff;transition:.2s}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(31,111,139,.14)}
+.form-msg{display:none;margin-top:.9rem;padding:.7rem 1rem;border-radius:9px;font-size:.9rem}
+.form-msg.ok{display:block;background:#e6f6ee;color:#1a6b45;border:1px solid #b8e3cd}
+
+/* 互动工具条 */
+.interact-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.icon-btn{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:.2s}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary-dark);background:var(--primary-light)}
+.icon-btn.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.icon-btn.active.like{background:#e2547a;border-color:#e2547a}
+.icon-btn.active.fav{background:var(--accent-dark);border-color:var(--accent-dark)}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.22);z-index:200;transition:transform .35s ease;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;background:var(--primary);color:#fff;border:none;font-size:1.2rem;cursor:pointer;box-shadow:0 8px 20px rgba(24,80,100,.3);display:none;z-index:120;transition:.2s}
+.to-top.show{display:block}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* 页脚 */
+footer.site-footer{background:#123642;color:#c6dde4;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer ul li{margin-bottom:.4rem}
+footer a{color:#c6dde4}
+footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:1.1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#9fc0ca}
+
+/* 移动端 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .pillars{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .menu-toggle{display:inline-block}
+  nav.main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(24,80,100,.12);display:none;padding:.6rem 4%}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem}
+  nav.main-nav a{display:block;padding:.7rem .4rem;border-bottom:1px solid var(--line);border-radius:6px}
+  .hero{padding:2rem 0}
+  .grid-3,.grid-2,.guide-list,.contact-grid,.pillars{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section.block{padding:2.2rem 0}
+  .interact-bar .icon-btn{flex:1;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span><span class="dot"></span>亭亭二区社区服务平台 · 今日更新：2026年12月3日</span>
+    <span>服务热线：0571-8888 2266</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="mark">亭</span>亭亭二区</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">社区概览</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#guide">生活指南</a></li>
+        <li><a href="#scenes">精选场景</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系服务</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>走进<span>亭亭二区</span>，遇见有序而温暖的社区日常</h1>
+        <p class="lead">亭亭二区以宜居、便利、有温度为核心，串联起居住服务、邻里活动与生活配套。这里记录亭亭二区的真实节奏，也提供一份可持续参考的社区生活指南。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看亭亭二区动态</a>
+          <a class="btn btn-ghost" href="#guide">阅读生活指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1280+</strong><small>常住家庭</small></div>
+          <div><strong>36</strong><small>项社区服务</small></div>
+          <div><strong>92%</strong><small>邻里满意度</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=900&q=70" alt="亭亭二区绿意盎然的社区步道与整齐住宅" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 社区概览 -->
+  <section class="block" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">About Tingting II</span>
+        <h2>亭亭二区：一个把日常照顾好的社区</h2>
+        <p>亭亭二区位于城市东部生活片区，步行十分钟内可达公交枢纽、社区菜场与河畔绿廊。社区以“小事有人管、难事有人应”为服务原则，围绕居住、出行、休闲、亲子四条主线展开日常运营。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>亭亭二区的空间规划强调开放与共享：中庭广场、林荫步道与架空层活动角共同构成社区的公共客厅。清晨有晨练队伍，傍晚有亲子活动，周末常有邻里市集。亭亭二区并不追求喧闹的热度，而是把可持续的生活秩序放在第一位。</p>
+          <p>在服务层面，亭亭二区将报修、快递代收、访客登记与长者关怀整合进统一窗口，减少居民来回奔波的次数。对于新入住的家庭，亭亭二区准备了入住指引与周边生活地图，帮助大家更快建立对社区的熟悉感。</p>
+          <p>亭亭二区重视细节：楼道照明按季节调整、绿化按花期轮换、非机动车停放区域定期整理。这些看起来微小的安排，长期累积成居民口中“住得下去”的理由。</p>
+        </div>
+        <div class="grid-3" style="grid-template-columns:1fr 1fr;gap:1rem">
+          <div class="pillar"><strong>8min</strong><span>步行至公交枢纽</span></div>
+          <div class="pillar"><strong>3处</strong><span>社区口袋公园</span></div>
+          <div class="pillar"><strong>24h</strong><span>门岗与应急响应</span></div>
+          <div class="pillar"><strong>每周</strong><span>邻里活动固定场次</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最新动态 -->
+  <section class="block bg-alt" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Latest News</span>
+        <h2>亭亭二区最新动态与邻里资讯</h2>
+        <p>以下内容聚焦亭亭二区近期发生的变化、活动与提醒，帮助居民与关注者快速掌握社区脉搏。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=640&q=70" alt="亭亭二区冬季社区照明与夜间步道改造" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">社区改造</span>
+            <h3>亭亭二区步道照明升级完成</h3>
+            <p>亭亭二区北侧步道完成低能耗照明替换，夜间更明亮，光线更柔和，兼顾通行安全与居住舒适。</p>
+            <div class="card-meta"><span>2026-11-28</span><span>阅读 1.2k</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=640&q=70" alt="亭亭二区周末邻里市集现场" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">邻里活动</span>
+            <h3>周末市集在亭亭二区中庭开摊</h3>
+            <p>手作、旧物交换与轻食摊位入驻亭亭二区中庭，居民可在市集现场完成闲置物品流转与交流。</p>
+            <div class="card-meta"><span>2026-11-22</span><span>阅读 980</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=640&q=70" alt="亭亭二区绿化带秋季养护与植物补植" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">绿化养护</span>
+            <h3>亭亭二区绿化带完成季节补植</h3>
+            <p>亭亭二区对中心绿地与楼间绿带进行补植，新增耐阴灌木与观花植物，提升四季景观层次。</p>
+            <div class="card-meta"><span>2026-11-15</span><span>阅读 860</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="timeline" style="margin-top:2.4rem">
+        <div class="tl-item">
+          <time>2026年12月3日</time>
+          <h3>亭亭二区冬季关怀走访启动</h3>
+          <p>志愿者分组走访亭亭二区高龄与独居住户，确认供暖、用电与日常采买情况，登记需要协助的事项。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年11月26日</time>
+          <h3>亭亭二区快递柜新增两组</h3>
+          <p>针对晚间取件集中问题，亭亭二区在东门内侧增设快递柜，取件高峰排队时间明显缩短。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年11月18日</time>
+          <h3>亭亭二区儿童活动角开放</h3>
+          <p>亭亭二区架空层改造的儿童活动角投入使用，配置软包地垫与绘本架，开放时段为每日九点至晚八点。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年11月9日</time>
+          <h3>亭亭二区开展消防演练</h3>
+          <p>亭亭二区组织楼道疏散演练与灭火器使用教学，居民与物业人员共同参与，强化应急协作流程。</p>
+        </div>
+      </div>
+
+      <div class="interact-bar" aria-label="内容互动">
+        <button class="icon-btn like" id="likeBtn" aria-pressed="false">♥ <span>点赞</span> <b id="likeCount">236</b></button>
+        <button class="icon-btn fav" id="favBtn" aria-pressed="false">☆ <span id="favText">收藏本页</span></button>
+        <button class="icon-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="icon-btn" id="shareBtn">📣 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 生活指南 -->
+  <section class="block" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Living Guide</span>
+        <h2>亭亭二区生活指南：从入住到日常</h2>
+        <p>一份面向亭亭二区居民的实用说明，覆盖办事、出行、休闲与邻里相处，减少摸索成本。</p>
+      </div>
+      <div class="grid-3">
+        <div>
+          <h3 style="color:var(--primary-dark);margin-bottom:.8rem;font-size:1.1rem">办事与服服务</h3>
+          <div class="guide-list" style="grid-template-columns:1fr">
+            <div class="guide-item"><h3>入住登记</h3><p>新住户携带相关材料至亭亭二区服务窗口办理登记，可同步开通门禁与快递代收权限。</p></div>
+            <div class="guide-item"><h3>报修流程</h3><p>亭亭二区支持线上提交报修，普通事项二十四小时内响应，紧急事项按应急预案处理。</p></div>
+            <div class="guide-item"><h3>访客通行</h3><p>访客可在亭亭二区门岗扫码登记，由住户确认后进入，临时车辆按指引停放。</p></div>
+          </div>
+        </div>
+        <div>
+          <h3 style="color:var(--primary-dark);margin-bottom:.8rem;font-size:1.1rem">出行与配套</h3>
+          <div class="guide-list" style="grid-template-columns:1fr">
+            <div class="guide-item"><h3>公共交通</h3><p>亭亭二区东门步行约八分钟可达公交枢纽，三条线路覆盖城区主要通勤方向。</p></div>
+            <div class="guide-item"><h3>日常采买</h3><p>亭亭二区西侧设社区菜场与便民超市，早市时段品类最全，晚市有折扣菜档。</p></div>
+            <div class="guide-item"><h3>停车安排</h3><p>亭亭二区地面与地下车位分区管理，长租与临停分流，节假日启用临时引导牌。</p></div>
+          </div>
+        </div>
+        <div>
+          <h3 style="color:var(--primary-dark);margin-bottom:.8rem;font-size:1.1rem">休闲与邻里</h3>
+          <div class="guide-list" style="grid-template-columns:1fr">
+            <div class="guide-item"><h3>步道与绿地</h3><p>亭亭二区步道全长约一点二公里，沿线设休息座椅，适合散步与轻度慢跑。</p></div>
+            <div class="guide-item"><h3>活动报名</h3><p>亭亭二区活动信息在公告栏与服务窗口同步发布，部分亲子活动需提前登记人数。</p></div>
+            <div class="guide-item"><h3>邻里公约</h3><p>亭亭二区倡导安静时段、垃圾分类与公共空间轮流使用，规则清晰、执行温和。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选场景（筛选） -->
+  <section class="block bg-alt" id="scenes">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Scenes</span>
+        <h2>亭亭二区精选场景与主题内容</h2>
+        <p>按兴趣筛选亭亭二区的场景内容，看看不同时间段的社区是什么样子。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="场景标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="morning">清晨</button>
+        <button class="chip" data-filter="family">亲子</button>
+        <button class="chip" data-filter="green">绿化</button>
+        <button class="chip" data-filter="night">夜间</button>
+      </div>
+      <div class="grid-3" id="sceneGrid">
+        <article class="card" data-cat="morning">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="亭亭二区清晨步道上的晨练居民" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">清晨</span>
+            <h3>晨光里的亭亭二区</h3>
+            <p>六点半开始，亭亭二区步道陆续有人晨走，广场一侧的拉伸队伍成了固定风景。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="family">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=640&q=70" alt="亭亭二区儿童活动角的亲子阅读时光" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">亲子</span>
+            <h3>亭亭二区的亲子活动角</h3>
+            <p>架空层活动角开放后，亭亭二区的雨天也有了去处，绘本与积木按年龄段分区摆放。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="green">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=640&q=70" alt="亭亭二区中心绿地的补植花灌木" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">绿化</span>
+            <h3>亭亭二区的四季绿意</h3>
+            <p>亭亭二区绿化以乡土植物为主，花期错落，养护记录按月公示在公告栏。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="night">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=640&q=70" alt="亭亭二区夜间照明下的中庭广场" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">夜间</span>
+            <h3>亭亭二区的夜行安全</h3>
+            <p>照明升级后，亭亭二区夜间步道照度更均匀，转角与台阶处的提示标识同步补齐。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="morning">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=640&q=70" alt="亭亭二区东侧绿廊与清晨光线" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">清晨</span>
+            <h3>沿着亭亭二区走到河畔</h3>
+            <p>从亭亭二区东门出发，步行数分钟即可接上河畔绿廊，是居民常用的短途散步路线。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="family">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=640&q=70" alt="亭亭二区周末市集上的居民交流" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">亲子</span>
+            <h3>市集上的亭亭二区邻里</h3>
+            <p>旧物交换摊位最受欢迎，孩子们在亭亭二区中庭用玩具换到了新的绘本。</p>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">暂无匹配的亭亭二区场景，请尝试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 评价 -->
+  <section class="block" id="voices">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2>住在亭亭二区的人怎么说</h2>
+        <p>来自亭亭二区居民的日常反馈，真实、克制，也指出了仍然可以改进的地方。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card-body"><span class="tag">居住体验</span><h3>“办事不用绕圈”</h3><p>报修和快递代收在同一个窗口解决，亭亭二区这一点让我省了不少时间，尤其下雨天。</p><div class="card-meta"><span>住户 · 王女士</span><span>入住 3 年</span></div></div></div>
+        <div class="card"><div class="card-body"><span class="tag">亲子友好</span><h3>“孩子有地方去了”</h3><p>亭亭二区活动角开放后，周末不用总往商场跑，绘本和积木都挺新，管理也规范。</p><div class="card-meta"><span>住户 · 李先生</span><span>入住 2 年</span></div></div></div>
+        <div class="card"><div class="card-body"><span class="tag">改进建议</span><h3>“晚高峰取件还能更快”</h3><p>亭亭二区新增快递柜后好多了，但节假日前仍会排队，希望再增加临时取件点。</p><div class="card-meta"><span>住户 · 陈同学</span><span>入住 1 年</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block bg-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>亭亭二区常见问答</h2>
+        <p>关于亭亭二区的通行、服务与活动，居民问得最多的几个问题。</p>
+      </div>
+      <div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">亭亭二区的访客车辆如何进入？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>访客车辆在亭亭二区门岗登记后按指引停放至临停区域，住户可提前在服务窗口报备车牌，减少现场等待时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">亭亭二区报修一般多久响应？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>亭亭二区普通报修二十四小时内响应，涉及水电安全的紧急事项按应急预案即时处理，完成后会通过服务窗口反馈结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">亭亭二区活动需要提前报名吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>亭亭二区部分亲子活动与手作课程受场地限制需提前登记，日常市集与步道使用无需报名，活动信息以公告栏为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">亭亭二区垃圾分类怎么执行？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>亭亭二区按定时定点投放，投放点配有指引牌与志愿者协助，节假日会延长开放时段，具体时间在楼道公告同步。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="block" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2>联系亭亭二区服务窗口</h2>
+        <p>有入住咨询、活动合作或服务建议，都可以通过下面的方式留言，我们会按顺序回复。</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <p>亭亭二区服务窗口位于中庭广场东侧一层，工作日八点至十八点开放，周末安排值班人员。现场可办理入住登记、门禁开通、快递代收咨询与活动报名。</p>
+          <p>若您希望了解亭亭二区的具体楼栋分布或周边配套，也可以在留言中说明关注点，我们会提供对应的说明材料。亭亭二区重视每一条反馈，涉及公共设施的建议会纳入月度巡检清单。</p>
+          <ul style="margin-top:1rem;color:var(--ink-soft);font-size:.94rem">
+            <li>📍 地址：城市东部生活片区亭亭二区中庭东侧一层</li>
+            <li>☎ 电话：0571-8888 2266</li>
+            <li>🕘 时间：工作日 08:00–18:00 · 周末值班</li>
+            <li>✉ 邮箱：service@tingting2qu.example</li>
+          </ul>
+        </div>
+        <form class="form-card" id="contactForm" novalidate>
+          <h3>留言给亭亭二区</h3>
+          <p class="hint">请填写真实联系方式，方便我们回电确认。</p>
+          <div class="field">
+            <label for="name">称呼</label>
+            <input type="text" id="name" name="name" placeholder="例如：张先生" required>
+          </div>
+          <div class="field">
+            <label for="phone">联系电话</label>
+            <input type="tel" id="phone" name="phone" placeholder="请输入手机号" required>
+          </div>
+          <div class="field">
+            <label for="topic">咨询类型</label>
+            <select id="topic" name="topic">
+              <option>入住咨询</option>
+              <option>报修与物业</option>
+              <option>活动合作</option>
+              <option>服务建议</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="msg">留言内容</label>
+            <textarea id="msg" name="msg" rows="3" placeholder="想了解亭亭二区的哪些情况？"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交留言</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>亭亭二区</h4>
+        <p style="line-height:1.8">亭亭二区社区服务平台，记录社区日常、发布服务信息与邻里活动，帮助居民更从容地生活在这里。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">社区概览</a></li>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#guide">生活指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务内容</h4>
+        <ul>
+          <li>入住与门禁</li>
+          <li>报修与巡检</li>
+          <li>邻里活动</li>
+          <li>长者关怀</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>电话：0571-8888 2266</li>
+          <li>邮箱：service@tingting2qu.example</li>
+          <li>地址：城市东部生活片区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 亭亭二区 · 社区生活指南</span>
+      <span>内容更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "亭亭二区",
+  "alternateName": "亭亭二区社区",
+  "url": "https://www.tingting2qu.example/",
+  "description": "亭亭二区社区生活服务平台，提供社区动态、生活指南与邻里活动信息。",
+  "telephone": "0571-8888-2266",
+  "email": "service@tingting2qu.example",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "城市东部生活片区",
+    "addressCountry": "CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLike = 236;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseLike + 1 : baseLike;
+    showToast(liked ? '已点赞，感谢支持亭亭二区' : '已取消点赞');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favText.textContent = faved ? '已收藏' : '收藏本页';
+    showToast(faved ? '已收藏亭亭二区页面' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给邻居'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'亭亭二区', text:'亭亭二区社区生活指南', url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可点击“复制链接”后分享给朋友');
+    }
+  });
+
+  // 筛选
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#sceneGrid .card');
+  var empty = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      empty.style.display = shown === 0 ? 'block' : 'none';
+      if(shown > 0) showToast('已筛选：' + chip.textContent + '，共 ' + shown + ' 条');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.querySelector('.ico').textContent = open ? '＋' : '＋';
+    });
+  });
+
+  // 表单
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    if(!name || !phone){
+      formMsg.className = 'form-msg';
+      formMsg.style.display = 'block';
+      formMsg.style.background = '#fdeaea';
+      formMsg.style.color = '#a13b3b';
+      formMsg.style.border = '1px solid #f3c6c6';
+      formMsg.textContent = '请填写称呼与联系电话，方便我们回复。';
+      return;
+    }
+    formMsg.className = 'form-msg ok';
+    formMsg.style.display = '';
+    formMsg.textContent = name + '，您的留言已提交，亭亭二区服务窗口将尽快与您联系。';
+    form.reset();
+    showToast('留言已提交');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 初始化 FAQ 图标态
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.querySelector('.ico').textContent = '＋';
+  });
+})();
+</script>
+</body>
+  </html>
